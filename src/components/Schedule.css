@@ -1,0 +1,128 @@
+.schedule-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.schedule-day-card {
+    display: flex;
+    align-items: stretch;
+    padding: 0;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.schedule-day-card:hover {
+    transform: translateX(10px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.schedule-date-box {
+    background: rgba(255, 255, 255, 0.03);
+    min-width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.schedule-date {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.schedule-day {
+    font-size: 1rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.schedule-content {
+    flex: 1;
+    padding: 1.5rem 2rem;
+}
+
+.schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 0.5rem;
+}
+
+.schedule-title {
+    font-size: 1.3rem;
+    margin: 0;
+    color: #fff;
+}
+
+.schedule-theme {
+    font-size: 0.9rem;
+    color: var(--accent-color);
+    background: rgba(34, 211, 238, 0.1);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.schedule-events {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.event-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.event-time {
+    font-family: var(--font-main);
+    color: #94a3b8;
+    font-weight: 600;
+    min-width: 50px;
+}
+
+.event-title {
+    margin: 0 0 0.2rem 0;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.event-desc {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .schedule-day-card {
+        flex-direction: column;
+    }
+
+    .schedule-date-box {
+        flex-direction: row;
+        gap: 1rem;
+        padding: 1rem;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        justify-content: flex-start;
+    }
+
+    .schedule-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .schedule-content {
+        padding: 1.5rem;
+    }
+}

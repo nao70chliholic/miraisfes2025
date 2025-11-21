@@ -1,0 +1,122 @@
+.hero {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+}
+
+.hero-bg-blob {
+    position: absolute;
+    width: 800px;
+    height: 800px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.2;
+    z-index: 0;
+    animation: float 15s infinite ease-in-out;
+}
+
+.blob-1 {
+    top: -20%;
+    left: -10%;
+    background: var(--primary-color);
+    animation-delay: 0s;
+}
+
+.blob-2 {
+    bottom: -20%;
+    right: -10%;
+    background: var(--secondary-color);
+    animation-delay: -7s;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(30px, 50px) scale(1.1);
+    }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 0 20px;
+    max-width: 1000px;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    letter-spacing: 0.2em;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.hero-title {
+    font-size: 7rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-year {
+    font-size: 3rem;
+    color: rgba(255, 255, 255, 0.1);
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+    margin-top: -10px;
+    letter-spacing: 0.5em;
+}
+
+.hero-copy-wrapper {
+    margin-bottom: 3rem;
+}
+
+.hero-copy-main {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(to right, #fff, #bae6fd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-copy-sub {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    .hero-year {
+        font-size: 2rem;
+    }
+
+    .hero-copy-main {
+        font-size: 1.4rem;
+    }
+
+    .hero-bg-blob {
+        width: 400px;
+        height: 400px;
+    }
+}
